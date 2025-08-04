@@ -1,0 +1,159 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: #35424a;
+    color: #ffffff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+nav {
+    margin: 20px 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background: #35424a;
+    color: #ffffff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+#logo-overlay {
+    position: fixed;
+    left: 0; top: 0; right: 0; bottom: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+#logo-animate {
+    width: 150px;
+    height: 150px;
+    animation: logo-spin-scale-hold 4.2s cubic-bezier(0.77,0,0.175,1) forwards;
+}
+
+@keyframes logo-spin-scale-hold {
+    0% {
+        transform: scale(3) rotate(0deg);
+        opacity: 1;
+    }
+    60% {
+        transform: scale(1) rotate(360deg);
+        opacity: 1;
+    }
+    90% {
+        transform: scale(1) rotate(360deg);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1) rotate(360deg);
+        opacity: 1;
+    }
+}
+
+#logo-overlay {
+    position: fixed;
+    left: 0; top: 0; right: 0; bottom: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+#logo-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#logo-animate {
+    width: 150px;
+    height: 150px;
+    animation: logo-spin-scale-hold 4.2s cubic-bezier(0.77,0,0.175,1) forwards;
+}
+
+#name-container {
+    position: absolute;
+    left: 50%;
+    top: calc(100% + -8px);     
+    transform: translateX(-50%);
+    width: max-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#logo-name {
+    font-family: 'Michroma', sans-serif;
+    font-size: 1.3rem;
+    color: #fff;
+    display: flex;
+    /* letter-spacing: 1px; */
+    /* gap: 2px; */
+    margin-top: 10px;
+    text-align: center;
+    font-weight: 600;
+    text-shadow: 1px 1px 4px #222;
+}
+
+.letter {
+  opacity: 0;
+  filter: blur(8px);
+  animation: clarify 0.6s ease-out forwards;
+}
+
+/* Animation keyframes */
+@keyframes clarify {
+    to {
+    opacity: 1;
+    filter: blur(0);
+    }
+}
+
+/* Delay for each letter */
+.letter:nth-child(1)  { animation-delay: 0.1s; }
+.letter:nth-child(2)  { animation-delay: 0.25s; }
+.letter:nth-child(3)  { animation-delay: 0.4s; }
+.letter:nth-child(4)  { animation-delay: 0.55s; }
+.letter:nth-child(5)  { animation-delay: 0.7s; }
+.letter:nth-child(6)  { animation-delay: 0.85s; } /* space */
+.letter:nth-child(7)  { animation-delay: 1.0s; }
+.letter:nth-child(8)  { animation-delay: 1.15s; }
+.letter:nth-child(9)  { animation-delay: 1.3s; }
+.letter:nth-child(10) { animation-delay: 1.45s; }
+.letter:nth-child(11) { animation-delay: 1.6s; }
+.letter:nth-child(12) { animation-delay: 1.75s; }
+.letter:nth-child(13) { animation-delay: 1.9s; }
